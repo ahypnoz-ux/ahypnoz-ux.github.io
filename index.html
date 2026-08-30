@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-title" content="Burn Onboard"/>
+<meta name="theme-color" content="#140c09"/>
+<meta name="robots" content="noindex"/>
+<title>Burn Elective Onboarding</title>
+<style>
+:root{--bg:#140c09;--card:#2b1b14;--line:#4a2e22;--ink:#f4e6d8;--muted:#c4a58e;--ember:#e35d1c;--gold:#e8b86a;--ok:#7dbe6a;--bad:#e06a4f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,Helvetica,sans-serif}
+header{position:sticky;top:0;background:#140c09f2;padding:12px 16px 8px;border-bottom:1px solid var(--line)}
+header h1{margin:0;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+header p{margin:4px 0 0;color:var(--muted);font-size:12px}
+nav{display:flex;gap:6px;overflow:auto;padding:8px 16px 10px}
+nav button{border:0;background:#2b1b14;color:var(--muted);border-radius:999px;padding:8px 12px;font:600 13px inherit;white-space:nowrap}
+nav button.on{background:var(--ember);color:#1a0b06}
+main{padding:18px 16px 64px;max-width:720px;margin:0 auto}
+h2{font-size:26px;line-height:1.15;margin:0 0 10px}
+h3{margin:20px 0 8px}p,li{color:var(--muted);line-height:1.5;font-size:15px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:10px 0}
+.warn{border-left:3px solid var(--ember);padding:10px 12px;background:#2a160f;border-radius:0 10px 10px 0;margin:12px 0}
+table{width:100%;border-collapse:collapse;font-size:13px}td,th{text-align:left;padding:7px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--gold);font-size:11px;text-transform:uppercase}
+.hide{display:none}.stat{font-size:28px;color:var(--gold);margin:0}
+label{display:block;border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:6px 0}
+.ok{border-color:var(--ok)}.bad{border-color:var(--bad)}
+button.go{background:var(--ember);border:0;color:#1a0b06;font-weight:700;padding:10px 14px;border-radius:10px}
+footer{color:#8d6b57;font-size:12px;padding:0 16px 40px}
+</style>
+</head>
+<body>
+<header>
+<h1>Burn Elective Onboarding</h1>
+<p>Bridgeport · CA-3s start Mon 9 Nov 2026 · no overnight call</p>
+</header>
+<nav>
+<button class="on" data-p="h">Home</button>
+<button data-p="d">Day 1</button>
+<button data-p="m">Manual</button>
+<button data-p="r">Protocol</button>
+<button data-p="q">Quiz</button>
+</nav>
+<main>
+<section id="h">
+<h2>Show up already oriented.</h2>
+<p>One site for the five CA-3s. Read it before Day 1. Bring ten questions.</p>
+<div class="warn">Not institutional policy. Attending, chart, and current orders win.</div>
+<div class="card"><p class="stat">6:45</p><p>Arrive, scrubs, board. Huddle 07:00. First case 07:30.</p></div>
+<div class="card"><p class="stat">2 mL</p><p>ABA 2023 adult start: 2 mL/kg/%TBSA LR. Titrate to urine. Do not run Parkland as the intra-op prescription.</p></div>
+<div class="card"><p class="stat">48 h</p><p>Succinylcholine is contraindicated after 48 hours post-burn.</p></div>
+<div class="card"><p class="stat">85°F</p><p>Room temp for major excision unless EnsoETM is running.</p></div>
+</section>
+<section id="d" class="hide">
+<h2>Day 1</h2>
+<p>Bridgeport is ~25 minutes from New Haven. Build a buffer.</p>
+<table>
+<tr><th>Time</th><th>What</th></tr>
+<tr><td>06:45</td><td>Scrubs, OR board</td></tr>
+<tr><td>07:00</td><td>Huddle with burn attending</td></tr>
+<tr><td>07:30</td><td>First case</td></tr>
+<tr><td>Late day</td><td>Debrief, case log, sign-out</td></tr>
+</table>
+<div class="warn">Sick or late: Bat Phone <b style="color:#f4e6d8">203-506-4258</b> between 06:30–07:00.</div>
+<ul>
+<li>You own the plan. CA-3s are not observers.</li>
+<li>Talk volumes, hemodynamics, temperature every 60 minutes.</li>
+<li>Escalate at 10:00, not 11:00.</li>
+<li>Parking / door / scrubs come in the week-before Day-of note. If you do not have it by Wed 4 Nov, email Dr. Kutner.</li>
+</ul>
+</section>
+<section id="m" class="hide">
+<h2>Study manual</h2>
+<h3>Phases</h3>
+<p><b style="color:#f4e6d8">Ebb 0–48h:</b> leak, low CO, high SVR. <b style="color:#f4e6d8">Flow 48–72h+:</b> fluid comes back — drop the drip. <b style="color:#f4e6d8">Hypermetabolic:</b> higher MAC, NMB resistance, heat loss.</p>
+<h3>TBSA</h3>
+<p>Count 2° and 3° only. Rule of Nines for speed, Lund-Browder for the real number. Overestimation causes fluid creep.</p>
+<h3>Fluids</h3>
+<div class="warn">Parkland (know it): 4 mL × kg × %TBSA, half in first 8 hours from time of injury.<br>This service (use it): 2 mL/kg/%TBSA adult thermal, 4 mL electrical. UO 0.5 mL/kg/hr adults. Never bolus oliguria — raise the hourly rate.</div>
+<h3>Airway</h3>
+<p>If you are debating intubation, intubate. ETT ≥ 8.0. No LMA. Co-oximetry for smoke. Sux only in the first 24–48h.</p>
+<h3>Drugs</h3>
+<p>Roc 2–5× with TOF. Ketamine 0.1–0.3 mg/kg/hr. Methadone 0.1–0.2 mg/kg IBW early, check QTc. TXA 1 g if EBL likely >500 mL. BIS 40–60.</p>
+<h3>OR</h3>
+<p>Two large-bore IVs. Foley. Core temp. Expect 2–4% blood volume lost per 1% TBSA excised. Type and cross. Cap 3 hours and <20% TBSA exposed. Warm the room until the surgeons complain.</p>
+</section>
+<section id="r" class="hide">
+<h2>Protocol</h2>
+<table>
+<tr><th>Item</th><th>Rule</th></tr>
+<tr><td>Hour 1 IVF</td><td>25 mL/kg/hr, cap 2 L</td></tr>
+<tr><td>Then</td><td>15 mL/kg/hr. Titrate UO 0.4–0.6</td></tr>
+<tr><td>PRBC</td><td>1 U per limb per hour; trunk doubles</td></tr>
+<tr><td>FFP</td><td>1 per 2 PRBC; 1 U before incision</td></tr>
+<tr><td>Triggers</td><td>HCT<24, PLT<90, INR>1.5</td></tr>
+</table>
+<h3>Feeds</h3>
+<p>Not NPO at midnight. Post-pyloric may continue. Gastric + tube + secured airway: residual <200 mL. Unsecured gastric: stop 6h prior. Lab glucose only if high-dose vitamin C.</p>
+<h3>Before induction</h3>
+<p>ETT ≥8.0, LMA out, access through warmers, sux gone if >48h, blood in the room, ketamine primed.</p>
+</section>
+<section id="q" class="hide">
+<h2>Self-assessment</h2>
+<div id="qs"></div>
+<button class="go" id="grade">Score it</button>
+<p id="out"></p>
+</section>
+</main>
+<footer>Unofficial teaching packet. Not Yale / YNHHS / Bridgeport policy. v1.0-mobile · 30 Aug 2026</footer>
+<script>
+const Q=[
+["ABA 2023 adult thermal start?","4 mL/kg/%TBSA","2 mL/kg/%TBSA LR, titrate to UO","20 mL/kg bolus",1,"Parkland is history. This service starts at 2 mL and titrates."],
+["Sux after burn?","Always fine","Fine 24–48h, then contraindicated","Never from minute zero",1,"Extrajunctional AChR after 48h."],
+["Oliguria first move?","500 mL bolus","Raise hourly rate","Start levo",1,"Never bolus oliguria."],
+["Adult UO target?","0.5 mL/kg/hr","2 mL/kg/hr","MAP only",0,"0.5 adults. Kids <30 kg: 1.0."],
+["Device you do not use?","ETT 8.0","LMA","Awake FOI",1,"No LMA in a major burn."],
+["Soft excision cap?","3h and <20% TBSA","Until graft is on","90 minutes",0,"Stage the rest."],
+["Room temp without EnsoETM?","68\u00b0F","85\u00b0F","PACU temp",1,"85\u00b0F."],
+["Post-pyloric feeds?","Stop midnight","May continue intra-op","TPN only",1,"These patients need 4–5k kcal."]
+];
+const box=document.getElementById("qs");
+box.innerHTML=Q.map((x,i)=>`<div class="card"><b>${i+1}. ${x[0]}</b>${[x[1],x[2],x[3]].map((o,j)=>`<label><input type="radio" name="q${i}" value="${j}"> ${o}</label>`).join("")}<p class="ex hide">${x[5]}</p></div>`).join("");
+document.getElementById("grade").onclick=()=>{
+ let n=0;
+ Q.forEach((x,i)=>{
+  const c=document.querySelector(`input[name=q${i}]:checked`);
+  const v=c?+c.value:-1;
+  document.querySelectorAll(`input[name=q${i}]`).forEach((inp,j)=>{
+   inp.parentElement.className=j===x[4]?"ok":(j===v?"bad":"");
+  });
+  box.querySelectorAll(".ex")[i].classList.remove("hide");
+  if(v===x[4])n++;
+ });
+ document.getElementById("out").textContent=n+" / "+Q.length;
+};
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{
+ document.querySelectorAll("nav button").forEach(x=>x.classList.remove("on"));
+ b.classList.add("on");
+ document.querySelectorAll("main section").forEach(s=>s.classList.toggle("hide",s.id!==b.dataset.p));
+ scrollTo(0,0);
+});
+</script>
+</body>
+</html>
